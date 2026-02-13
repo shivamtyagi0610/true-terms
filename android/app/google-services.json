@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "744684690216",
+    "project_id": "trueterms-8067d",
+    "storage_bucket": "trueterms-8067d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744684690216:android:af63623171335793b8ce1d",
+        "android_client_info": {
+          "package_name": "com.example.trust_assistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJkTu2J-DJ8DehXXiX8F77XEky7cwersE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
